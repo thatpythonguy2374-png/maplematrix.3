@@ -43,7 +43,7 @@ const App = () => (
             <Route path="/contact" element={<Contact />} />
 
             <Route
-              path="/legal/terms-&-condition"
+              path="/legal/terms-and-condition"
               element={<TermsAndConditionPage />}
             />
             <Route

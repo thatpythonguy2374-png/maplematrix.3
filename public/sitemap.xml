@@ -8,18 +8,18 @@
     <url>
         <loc>https://maplematrix.in/contact</loc>
     </url>
-    <url>
-        <loc>https://maplematrix.in/website-development</loc>
-    </url>
-    <url>
-        <loc>https://maplematrix.in/e-commerce-development</loc>
-    </url>
-    <url>
-        <loc>https://maplematrix.in/seo-services</loc>
-    </url>
-    <url>
-        <loc>https://maplematrix.in/mobile-app-development</loc>
-    </url>
+   <url>
+    <loc>https://maplematrix.in/services/website-development</loc>
+</url>
+<url>
+    <loc>https://maplematrix.in/services/e-commerce-development</loc>
+</url>
+<url>
+    <loc>https://maplematrix.in/services/seo-services</loc>
+</url>
+<url>
+    <loc>https://maplematrix.in/services/mobile-app-development</loc>
+</url>
     <url>
         <loc>https://maplematrix.in/privacy-policy</loc>
     </url>

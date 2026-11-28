@@ -1,0 +1,38 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- Main Pages -->
+    <url>
+        <loc>https://maplematrix.in/</loc>
+    </url>
+    <url>
+        <loc>https://maplematrix.in/about</loc>
+    </url>
+    <url>
+        <loc>https://maplematrix.in/contact</loc>
+    </url>
+
+    <!-- Services -->
+    <url>
+        <loc>https://maplematrix.in/website-development</loc>
+    </url>
+    <url>
+        <loc>https://maplematrix.in/e-commerce-development</loc>
+    </url>
+    <url>
+        <loc>https://maplematrix.in/seo-services</loc>
+    </url>
+    <url>
+        <loc>https://maplematrix.in/mobile-app-development</loc>
+    </url>
+
+    <!-- Legal Pages -->
+    <url>
+        <loc>https://maplematrix.in/privacy-policy</loc>
+    </url>
+    <url>
+        <loc>https://maplematrix.in/terms-and-conditions</loc>
+    </url>
+
+</urlset>

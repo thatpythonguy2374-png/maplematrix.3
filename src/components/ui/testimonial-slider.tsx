@@ -49,7 +49,7 @@ const testimonials: Testimonial[] = [
     quote:
       "We launch your website and provide ongoing support to help you grow your digital presence.",
 
-    image: "/images/home/support.jpg",
+    image: "/images/home/support.webp",
   },
 ];
 

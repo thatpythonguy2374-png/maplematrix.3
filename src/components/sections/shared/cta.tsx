@@ -33,7 +33,7 @@ const CTA = () => {
         </StaggerContainer>
         <div className="w-full max-w-[1100px] mx-auto">
           <img
-            src="/images/web-development-showcase.png"
+            src="/images/web-development-showcase.webp"
             alt="Maple Matrix website development showcased across three desktop displays"
             className="w-full h-auto object-contain"
           />

@@ -1,0 +1,28 @@
+# Maple Matrix
+
+> Maple Matrix is a digital development company based in Delhi, India, helping businesses build and grow their digital presence.
+
+## Services
+
+- [Website Development](https://maplematrix.in/services/website-development)
+  Custom and responsive website development.
+
+- [E-Commerce Development](https://maplematrix.in/services/e-commerce-development)
+  Online store development and e-commerce solutions.
+
+- [SEO Optimization](https://maplematrix.in/services/seo-optimization)
+  Search engine optimization and organic visibility.
+
+- [Mobile App Development](https://maplematrix.in/services/mobile-app-development)
+  Mobile application development for businesses.
+
+## Company Information
+
+- [Home](https://maplematrix.in/)
+- [About Us](https://maplematrix.in/about)
+- [Contact](https://maplematrix.in/contact)
+
+## Legal
+
+- [Privacy Policy](https://maplematrix.in/privacy-policy)
+- [Terms and Conditions](https://maplematrix.in/terms-and-conditions)

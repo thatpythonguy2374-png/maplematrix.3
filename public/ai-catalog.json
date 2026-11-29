@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schema.org",
+  "name": "Maple Matrix",
+  "description": "Maple Matrix is a digital development company offering website development, e-commerce development, SEO optimization and mobile app development services.",
+  "url": "https://maplematrix.in/",
+  "services": [
+    {
+      "name": "Website Development",
+      "url": "https://maplematrix.in/services/website-development"
+    },
+    {
+      "name": "E-Commerce Development",
+      "url": "https://maplematrix.in/services/e-commerce-development"
+    },
+    {
+      "name": "SEO Optimization",
+      "url": "https://maplematrix.in/services/seo-optimization"
+    },
+    {
+      "name": "Mobile App Development",
+      "url": "https://maplematrix.in/services/mobile-app-development"
+    }
+  ]
+}

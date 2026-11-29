@@ -24,5 +24,5 @@
 
 ## Legal
 
-- [Privacy Policy](https://maplematrix.in/privacy-policy)
-- [Terms and Conditions](https://maplematrix.in/terms-and-conditions)
+- [Privacy Policy](https://maplematrix.in/legal/privacy-policy)
+- [Terms and Conditions](https://maplematrix.in/legal/terms-and-condition)

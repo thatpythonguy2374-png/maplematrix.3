@@ -5,9 +5,6 @@ import { AnimateOnView } from "@/components/ui/motion/animate-on-view";
 import { StaggerContainer } from "@/components/ui/motion/stagger";
 
 const Hero = () => {
-  const iPhone =
-    "https://drive.google.com/thumbnail?id=10mqipo1UIlYC18MhgQLVjdox_b8lR88a&sz=w1000";
-
   return (
     <section
       className="
@@ -30,13 +27,10 @@ const Hero = () => {
       <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           <StaggerContainer>
-            <AnimateOnView blur>
-              {/* text-balance fixes the stranded "For" on line one */}
-              <h1 className="h1 text-[#F5F1ED] mb-5 text-balance">
-                Web Designs That Speak For Your{" "}
-                <span className="text-gradient">Brand.</span>
-              </h1>
-            </AnimateOnView>
+            <h1 className="h1 text-[#F5F1ED] mb-5 text-balance">
+              Web Designs That Speak For Your{" "}
+              <span className="text-gradient">Brand.</span>
+            </h1>
 
             <AnimateOnView blur delay={0.2}>
               <p className="text-body-md text-[#EFE8E1] max-w-xl mx-auto mb-8 text-balance">
@@ -77,6 +71,7 @@ const Hero = () => {
                     alt="Responsive website displayed on a tablet"
                     width={568}
                     height={728}
+                    loading="eager"
                     decoding="async"
                     draggable={false}
                     className="w-full h-full object-contain drop-shadow-[0_24px_40px_rgba(0,0,0,0.6)]"
@@ -92,6 +87,7 @@ const Hero = () => {
                     alt="Website displayed on a desktop monitor"
                     width={808}
                     height={600}
+                    loading="eager"
                     decoding="async"
                     draggable={false}
                     className="w-full h-full object-contain drop-shadow-[0_24px_40px_rgba(0,0,0,0.6)]"
@@ -107,7 +103,7 @@ const Hero = () => {
                     alt="Website displayed on a mobile phone"
                     width={408}
                     height={808}
-                    fetchPriority="high"
+                    loading="eager"
                     decoding="async"
                     draggable={false}
                     className="w-full h-full object-contain brightness-[0.88] drop-shadow-[0_24px_40px_rgba(0,0,0,0.7)]"

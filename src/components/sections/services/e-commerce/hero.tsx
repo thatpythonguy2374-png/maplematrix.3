@@ -105,7 +105,7 @@ const Hero = () => {
                     </p>
                   </div>
 
-                  <ServiceEnquiryForm />
+                  <ServiceEnquiryForm variant="ecommerce" />
                 </div>
               </div>
             </AnimateOnView>

@@ -30,22 +30,21 @@ export const AnimateOnView = ({
         opacity,
         y,
         filter: blur ? "blur(8px)" : "blur(0px)",
-        scale: scale ? 0.95 : 1
+        scale: scale ? 0.95 : 1,
       }}
       whileInView={{
         opacity: 1,
         y: 0,
         filter: "blur(0px)",
-        scale: 1
+        scale: 1,
       }}
       viewport={{ once, margin: "-50px" }}
       transition={{
-        duration: 0.8, // Slightly longer duration for blur/scale feel
+        duration: 0.6,
         delay,
-        ease: [0.21, 0.47, 0.32, 0.98]
+        ease: [0.21, 0.47, 0.32, 0.98],
       }}
-      {...props}
-    >
+      {...props}>
       {children}
     </Component>
   );

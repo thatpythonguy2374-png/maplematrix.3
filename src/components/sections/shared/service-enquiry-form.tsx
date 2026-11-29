@@ -4,19 +4,65 @@ import { sendContactEmail } from "@/lib/send-contact-email";
 
 type ServiceOption = { value: string; label: string };
 
-const ECOMMERCE_OPTIONS: ServiceOption[] = [
-  { value: "E-commerce Development", label: "E-commerce Website Development" },
-  { value: "Custom Online Store", label: "Custom Online Store" },
-  { value: "Marketplace Development", label: "Multi-vendor Marketplace" },
-  { value: "B2B E-commerce", label: "B2B E-commerce Platform" },
-  { value: "E-commerce Redesign", label: "E-commerce Redesign" },
-  { value: "Other", label: "Other" },
-];
+const SERVICE_PRESETS = {
+  ecommerce: {
+    source: "E-commerce service page",
+    options: [
+      {
+        value: "E-commerce Development",
+        label: "E-commerce Website Development",
+      },
+      { value: "Custom Online Store", label: "Custom Online Store" },
+      { value: "Marketplace Development", label: "Multi-vendor Marketplace" },
+      { value: "B2B E-commerce", label: "B2B E-commerce Platform" },
+      { value: "E-commerce Redesign", label: "E-commerce Redesign" },
+      { value: "Other", label: "Other" },
+    ],
+  },
+  website: {
+    source: "Website development service page",
+    options: [
+      { value: "Business Website", label: "Business Website Development" },
+      { value: "Custom Website", label: "Custom Website Development" },
+      { value: "Landing Page", label: "Landing Page Design" },
+      { value: "Website Redesign", label: "Website Redesign" },
+      { value: "Web Application", label: "Web Application Development" },
+      { value: "Other", label: "Other" },
+    ],
+  },
+  seo: {
+    source: "SEO service page",
+    options: [
+      { value: "SEO Services", label: "SEO Services" },
+      { value: "Local SEO", label: "Local SEO" },
+      { value: "Technical SEO", label: "Technical SEO Audit" },
+      { value: "On-page SEO", label: "On-page SEO & Content" },
+      { value: "Link Building", label: "Link Building" },
+      { value: "Other", label: "Other" },
+    ],
+  },
+  mobile: {
+    source: "Mobile app development service page",
+    options: [
+      { value: "Android App", label: "Android App Development" },
+      { value: "iOS App", label: "iOS App Development" },
+      {
+        value: "Cross-platform App",
+        label: "Cross-platform App (React Native / Flutter)",
+      },
+      { value: "App Redesign", label: "App UI/UX Redesign" },
+      { value: "Other", label: "Other" },
+    ],
+  },
+} satisfies Record<string, { source: string; options: ServiceOption[] }>;
+
+export type ServiceVariant = keyof typeof SERVICE_PRESETS;
 
 type Props = {
-  /** Shown in the email so you know which page the lead came from */
+  /** Picks the dropdown options and the lead source for each service page */
+  variant?: ServiceVariant;
+  /** Optional overrides */
   source?: string;
-  /** Pass different options on other service pages (mobile app, SEO, etc.) */
   options?: ServiceOption[];
   defaultService?: string;
 };
@@ -27,10 +73,16 @@ const inputClass =
   "w-full rounded-xl border border-[#493B30] bg-[#0E0D0C]/80 px-4 py-3 text-sm text-[#F5F1ED] outline-none transition placeholder:text-[#786C63] focus:border-[#C9A283] focus:ring-2 focus:ring-[#C9A283]/15";
 
 const ServiceEnquiryForm = ({
-  source = "E-commerce service page",
-  options = ECOMMERCE_OPTIONS,
+  variant = "ecommerce",
+  source,
+  options,
   defaultService,
 }: Props) => {
+  const preset = SERVICE_PRESETS[variant];
+  const finalOptions = options ?? preset.options;
+  const finalSource = source ?? preset.source;
+
+  const uid = React.useId();
   const [status, setStatus] = React.useState<Status>("idle");
   const [errorMsg, setErrorMsg] = React.useState("");
 
@@ -48,7 +100,7 @@ const ServiceEnquiryForm = ({
       name: String(fd.get("name") || "").trim(),
       phone: String(fd.get("phone") || "").trim(),
       service: String(fd.get("service") || ""),
-      source,
+      source: finalSource,
       botcheck: fd.get("botcheck") === "on",
     });
 
@@ -75,12 +127,12 @@ const ServiceEnquiryForm = ({
 
       <div>
         <label
-          htmlFor="name"
+          htmlFor={`${uid}-name`}
           className="mb-2 block text-sm font-medium text-[#F5F1ED]">
           Full Name
         </label>
         <input
-          id="name"
+          id={`${uid}-name`}
           name="name"
           type="text"
           placeholder="Enter your full name"
@@ -92,12 +144,12 @@ const ServiceEnquiryForm = ({
 
       <div>
         <label
-          htmlFor="phone"
+          htmlFor={`${uid}-phone`}
           className="mb-2 block text-sm font-medium text-[#F5F1ED]">
           Phone Number
         </label>
         <input
-          id="phone"
+          id={`${uid}-phone`}
           name="phone"
           type="tel"
           placeholder="+91 98765 43210"
@@ -111,17 +163,17 @@ const ServiceEnquiryForm = ({
 
       <div>
         <label
-          htmlFor="service"
+          htmlFor={`${uid}-service`}
           className="mb-2 block text-sm font-medium text-[#F5F1ED]">
           Type of Service
         </label>
         <select
-          id="service"
+          id={`${uid}-service`}
           name="service"
           required
-          defaultValue={defaultService ?? options[0].value}
+          defaultValue={defaultService ?? finalOptions[0].value}
           className="w-full appearance-none rounded-xl border border-[#493B30] bg-[#0E0D0C]/80 px-4 py-3 text-sm text-[#B8AAA0] outline-none transition focus:border-[#C9A283] focus:ring-2 focus:ring-[#C9A283]/15">
-          {options.map((o) => (
+          {finalOptions.map((o) => (
             <option key={o.value} value={o.value}>
               {o.label}
             </option>
@@ -141,7 +193,6 @@ const ServiceEnquiryForm = ({
         )}
       </button>
 
-      {/* Status message (read out by screen readers) */}
       <p
         role="status"
         aria-live="polite"

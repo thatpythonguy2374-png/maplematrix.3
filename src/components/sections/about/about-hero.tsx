@@ -5,7 +5,7 @@ import { Newsletter } from "@/components/ui/newsletter";
 
 const AboutHero = () => {
   return (
-    <section className="relative md:h-screen flex items-center justify-start overflow-hidden pt-32 pb-20 bg-[url(/images/about/about-hero.png)] bg-cover bg-center">
+    <section className="relative md:h-screen flex items-center justify-start overflow-hidden pt-32 pb-20 bg-[url(/images/about/about-hero.webp)] bg-cover bg-center">
       {/* Background Placeholder */}
       <div className="absolute inset-0 bg-black/35"></div>
 

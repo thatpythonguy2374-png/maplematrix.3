@@ -1,7 +1,48 @@
 import { AnimateOnView } from "@/components/ui/motion/animate-on-view";
 import { StaggerContainer } from "@/components/ui/motion/stagger";
-
+import { Helmet } from "react-helmet-async";
 const Hero = () => {
+  <Helmet>
+    <title>Mobile App Development Company in Delhi | Maple Matrix</title>
+
+    <meta
+      name="description"
+      content="Maple Matrix provides mobile app development services in Delhi. We create user-friendly, scalable and feature-rich mobile applications to support your business goals."
+    />
+
+    <link
+      rel="canonical"
+      href="https://maplematrix.in/services/mobile-app-development"
+    />
+
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Maple Matrix" />
+
+    <meta
+      property="og:title"
+      content="Mobile App Development Services | Maple Matrix"
+    />
+    <meta
+      property="og:description"
+      content="Turn your app ideas into reality with custom mobile applications designed for performance, usability and business growth."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://maplematrix.in/services/mobile-app-development"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Mobile App Development | Maple Matrix"
+    />
+    <meta
+      name="twitter:description"
+      content="Build powerful mobile applications with custom app development solutions from Maple Matrix."
+    />
+  </Helmet>;
+
   return (
     <section
       className="

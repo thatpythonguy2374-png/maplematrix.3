@@ -71,7 +71,7 @@ const IntegrationHero = () => {
         {/* Hero Section */}
         <StaggerContainer className="max-w-[540px] mx-auto text-center">
           <AnimateOnView blur>
-            <h1 className="h2 md:mb-5 mb-3">Services That Fit Your Needs</h1>
+            <h2 className="h2 md:mb-5 mb-3">Services That Fit Your Needs</h2>
           </AnimateOnView>
           <AnimateOnView blur delay={0.2}>
             <p className="text-lg">

@@ -21,7 +21,7 @@ const Home = () => {
           name="description"
           content="Maple Matrix is a website development company in Delhi offering custom website development, mobile app development, e-commerce solutions and digital services for businesses."
         />
-
+        <link rel="canonical" href="https://www.maplematrix.in/" />
         <meta name="robots" content="index, follow" />
 
         <meta name="author" content="Maple Matrix" />
@@ -47,10 +47,32 @@ const Home = () => {
           content="Maple Matrix | Website Development Company in Delhi"
         />
 
-        <meta
-          name="twitter:description"
-          content="Custom website development, mobile apps and e-commerce solutions for modern businesses."
-        />
+        {/* Structured Data - Organization and Website */}
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Organization",
+                "@id": "https://maplematrix.in/#organization",
+                name: "Maple Matrix",
+                url: "https://maplematrix.in/",
+                description:
+                  "Maple Matrix is a web development company in Delhi offering website development, e-commerce development, SEO optimization and mobile app development services.",
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://maplematrix.in/#website",
+                url: "https://maplematrix.in/",
+                name: "Maple Matrix",
+                publisher: {
+                  "@id": "https://maplematrix.in/#organization",
+                },
+                inLanguage: "en-IN",
+              },
+            ],
+          })}
+        </script>
       </Helmet>
       <Layout>
         <Hero />

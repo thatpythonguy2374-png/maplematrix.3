@@ -1,7 +1,48 @@
 import { AnimateOnView } from "@/components/ui/motion/animate-on-view";
 import { StaggerContainer } from "@/components/ui/motion/stagger";
-
+import { Helmet } from "react-helmet-async";
 const Hero = () => {
+  <Helmet>
+    <title>Website Development Company in Delhi | Maple Matrix</title>
+
+    <meta
+      name="description"
+      content="Maple Matrix offers professional website development services in Delhi. We build responsive, modern and SEO-friendly websites tailored to your business needs."
+    />
+
+    <link
+      rel="canonical"
+      href="https://maplematrix.in/services/website-development"
+    />
+
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Maple Matrix" />
+
+    <meta
+      property="og:title"
+      content="Website Development Services | Maple Matrix"
+    />
+    <meta
+      property="og:description"
+      content="Build a strong online presence with custom, responsive and high-performing websites designed around your business goals."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://maplematrix.in/services/website-development"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Website Development Services | Maple Matrix"
+    />
+    <meta
+      name="twitter:description"
+      content="Get a modern, responsive and SEO-friendly website built to help your business grow."
+    />
+  </Helmet>;
+
   return (
     <section
       className="

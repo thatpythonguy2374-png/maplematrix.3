@@ -2,7 +2,7 @@ import Container from "@/components/container";
 import Layout from "@/components/layout";
 import LegalHero from "@/components/sections/legal/hero";
 import { appConfig } from "@/utils/app-config";
-
+import { Helmet } from "react-helmet-async";
 const TermsAndConditionPage = () => {
   const jsonLd = {
     "@context": "https://schema.org",
@@ -11,6 +11,41 @@ const TermsAndConditionPage = () => {
     description: `${appConfig.description}`,
     url: `${appConfig.url}/legal/terms-&-condition`,
   };
+
+  <Helmet>
+    <title>Terms & Conditions | Maple Matrix</title>
+
+    <meta
+      name="description"
+      content="Review the Terms and Conditions governing the use of the Maple Matrix website, services, content and other digital offerings."
+    />
+
+    <link
+      rel="canonical"
+      href="https://maplematrix.in/legal/terms-and-condition"
+    />
+
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Maple Matrix" />
+
+    <meta property="og:title" content="Terms & Conditions | Maple Matrix" />
+    <meta
+      property="og:description"
+      content="Read the terms and conditions applicable to using the Maple Matrix website and services."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://maplematrix.in/legal/terms-and-condition"
+    />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Terms & Conditions | Maple Matrix" />
+    <meta
+      name="twitter:description"
+      content="Understand the terms governing the use of Maple Matrix services and website."
+    />
+  </Helmet>;
 
   return (
     <>

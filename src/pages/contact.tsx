@@ -13,7 +13,7 @@ const Contact = () => {
           name="description"
           content="Looking for website development, app development or e-commerce website services in India? Contact Maple Matrix for custom website development, e-commerce website, app development and SEO."
         />
-
+        <link rel="canonical" href="https://www.maplematrix.in/about" />
         <meta name="robots" content="index, follow" />
 
         <meta name="author" content="Maple Matrix" />
@@ -44,7 +44,6 @@ const Contact = () => {
           name="twitter:description"
           content="Let's bring your ideas to life. Contact Maple Matrix for website, app and e-commerce development services across India."
         />
-        <link rel="canonical" href="https://www.maplematrix.in/contact" />
       </Helmet>
       <Layout>
         <ContactForm />

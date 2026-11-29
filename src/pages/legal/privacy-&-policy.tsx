@@ -3,6 +3,7 @@ import Layout from "@/components/layout";
 import LegalHero from "@/components/sections/legal/hero";
 import SEO from "@/components/seo";
 import { appConfig } from "@/utils/app-config";
+import { Helmet } from "react-helmet-async";
 
 const PrivacyPolicyPage = () => {
   const jsonLd = {
@@ -12,6 +13,38 @@ const PrivacyPolicyPage = () => {
     description: `${appConfig.description}`,
     url: `${appConfig.url}/legal/privacy-&-policy`,
   };
+
+  <Helmet>
+    <title>Privacy Policy | Maple Matrix</title>
+
+    <meta
+      name="description"
+      content="Read the Maple Matrix Privacy Policy to understand how we collect, use, protect and manage your personal information when you visit our website or use our services."
+    />
+
+    <link rel="canonical" href="https://maplematrix.in/legal/privacy-policy" />
+
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Maple Matrix" />
+
+    <meta property="og:title" content="Privacy Policy | Maple Matrix" />
+    <meta
+      property="og:description"
+      content="Learn how Maple Matrix handles and protects your personal information and respects your privacy."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://maplematrix.in/legal/privacy-policy"
+    />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Privacy Policy | Maple Matrix" />
+    <meta
+      name="twitter:description"
+      content="Understand how Maple Matrix collects, uses and protects your information."
+    />
+  </Helmet>;
 
   return (
     <>

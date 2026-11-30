@@ -11,7 +11,7 @@ interface SEOProps {
   noIndex?: boolean;
 }
 
-const SITE_URL = "https://maplematrix.com";
+const SITE_URL = "https://maplematrix.in";
 
 const SEO = ({
   title,

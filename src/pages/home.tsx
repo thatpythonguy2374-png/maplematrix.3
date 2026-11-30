@@ -15,7 +15,10 @@ const Home = () => {
   return (
     <>
       <Helmet>
-        <title>Website Development Company in Delhi | Maple Matrix</title>
+        <title>
+          Website Development Company in Dwarka, Delhi | Maple Matrix
+        </title>
+        <link rel="icon" type="image/png" href="/favicon.png" />
 
         <meta
           name="description"

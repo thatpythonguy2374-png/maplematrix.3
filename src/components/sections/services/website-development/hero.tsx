@@ -13,7 +13,7 @@ const Hero = () => {
 
     <link
       rel="canonical"
-      href="https://maplematrix.in/services/website-development-company-in-delhi/"
+      href="https://maplematrix.in/services/website-development-company-in-delhi"
     />
 
     <meta name="robots" content="index, follow" />
@@ -30,7 +30,7 @@ const Hero = () => {
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://maplematrix.in/services/website-development-company-in-delhi/"
+      content="https://maplematrix.in/services/website-development-company-in-delhi"
     />
 
     <meta name="twitter:card" content="summary_large_image" />

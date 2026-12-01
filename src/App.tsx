@@ -12,20 +12,16 @@ import Contact from "./pages/contact";
 // import BlogDashboard from "./pages/dashboard/blog";
 // import BlogEditor from "./pages/dashboard/blog/editor";
 // import ProfilePage from "./pages/dashboard/profile";
-
 import Home from "./pages/home";
-
 import PrivacyPolicyPage from "./pages/legal/privacy-&-policy";
 import TermsAndConditionPage from "./pages/legal/terms-&-condition";
-
 import NotFound from "./pages/not-found";
-
 import ECommerce from "./pages/services/e-commerce";
 import SEO from "./pages/services/seo";
 import MobileApp from "./pages/services/mobile-app-development";
-import WebApplications from "./pages/services/web-applications";
+// import WebApplications from "./pages/services/web-applications";
 import WebsiteDevelopment from "./pages/services/website-development";
-import WebsiteMaintain from "./pages/services/website-maintain";
+// import WebsiteMaintain from "./pages/services/website-maintain";
 
 const queryClient = new QueryClient();
 
@@ -51,24 +47,27 @@ const App = () => (
               element={<PrivacyPolicyPage />}
             />
 
-            <Route path="/services/e-commerce" element={<ECommerce />} />
-            <Route path="/services/seo" element={<SEO />} />
             <Route
-              path="/services/mobile-app-development"
+              path="/services/e-commerce-website-development"
+              element={<ECommerce />}
+            />
+            <Route path="/services/seo-services-in-delhi" element={<SEO />} />
+            <Route
+              path="/services/mobile-app-development-in-delhi"
               element={<MobileApp />}
             />
-            <Route
+            {/* <Route
               path="/services/web-applications"
               element={<WebApplications />}
-            />
+            /> */}
             <Route
-              path="/services/website-development"
+              path="/services/website-development-company-in-delhi"
               element={<WebsiteDevelopment />}
             />
-            <Route
+            {/* <Route
               path="/services/website-maintain"
               element={<WebsiteMaintain />}
-            />
+            /> */}
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>

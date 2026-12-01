@@ -10,10 +10,19 @@ const pageLinks = [
 ];
 
 const serviceLinks = [
-  { title: "Website Development", href: "/services/website-development" },
-  { title: "E-Commerce Development", href: "/services/e-commerce" },
-  { title: "SEO Services", href: "/services/seo" },
-  { title: "Mobile App Development", href: "/services/mobile-app-development" },
+  {
+    title: "Website Development",
+    href: "/services/website-development-company-in-delhi/",
+  },
+  {
+    title: "E-Commerce Development",
+    href: "/services/e-commerce-website-development",
+  },
+  { title: "SEO Services", href: "/services/seo-services-in-delhi" },
+  {
+    title: "Mobile App Development",
+    href: "/services/mobile-app-development-in-delhi",
+  },
 ];
 
 const utilityLinks = [

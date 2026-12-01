@@ -8,12 +8,12 @@ const Hero = () => {
 
     <meta
       name="description"
-      content="Maple Matrix offers professional website development services in Delhi. We build responsive, modern and SEO-friendly websites tailored to your business needs."
+      content="Looking for a website development company in Delhi? Maple Matrix builds custom business websites, e-commerce stores and web applications tailored to your business needs."
     />
 
     <link
       rel="canonical"
-      href="https://maplematrix.in/services/website-development"
+      href="https://maplematrix.in/services/website-development-company-in-delhi/"
     />
 
     <meta name="robots" content="index, follow" />
@@ -30,7 +30,7 @@ const Hero = () => {
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://maplematrix.in/services/website-development"
+      content="https://maplematrix.in/services/website-development-company-in-delhi/"
     />
 
     <meta name="twitter:card" content="summary_large_image" />
@@ -53,7 +53,8 @@ const Hero = () => {
         pb-16 md:pb-24
         bg-[url('/images/home/hero-bg.webp')]
         bg-cover bg-center bg-no-repeat
-      ">
+      "
+    >
       {/* Warm charcoal overlay */}
       <div className="absolute inset-0 bg-[#171412]/45 pointer-events-none" />
 

@@ -14,7 +14,10 @@ const Hero = () => {
       content="Maple Matrix provides e-commerce website development services in Delhi. We build secure, scalable and user-friendly online stores that help businesses sell online."
     />
 
-    <link rel="canonical" href="https://maplematrix.in/services/e-commerce" />
+    <link
+      rel="canonical"
+      href="https://maplematrix.in/services/e-commerce-website-development"
+    />
 
     <meta name="robots" content="index, follow" />
     <meta name="author" content="Maple Matrix" />
@@ -30,7 +33,7 @@ const Hero = () => {
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://maplematrix.in/services/e-commerce"
+      content="https://maplematrix.in/services/e-commerce-website-development"
     />
 
     <meta name="twitter:card" content="summary_large_image" />
@@ -53,7 +56,8 @@ const Hero = () => {
         pb-16 md:pb-24
         bg-[url('/images/home/hero-bg.webp')]
         bg-cover bg-center bg-no-repeat
-      ">
+      "
+    >
       {/* Warm charcoal overlay */}
       <div className="absolute inset-0 bg-[#171412]/45 pointer-events-none" />
 

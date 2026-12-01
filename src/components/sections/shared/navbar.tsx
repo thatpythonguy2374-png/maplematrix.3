@@ -29,19 +29,19 @@ import { Link } from "react-router-dom";
 const servicePages = [
   {
     name: "Website Development",
-    href: "/services/website-development",
+    href: "/services/website-development-company-in-delhi/",
   },
   {
     name: "E-commerce Development",
-    href: "/services/e-commerce",
+    href: "/services/e-commerce-website-development",
   },
   {
     name: "SEO Optimization",
-    href: "/services/seo",
+    href: "/services/seo-services-in-delhi",
   },
   {
     name: "Mobile App Development",
-    href: "/services/mobile-app-development",
+    href: "/services/mobile-app-development-in-delhi",
   },
 ];
 
@@ -86,13 +86,15 @@ const Navbar = () => {
         scrolled
           ? "border-b border-border bg-background/90 backdrop-blur-md"
           : "border-b border-transparent bg-transparent"
-      }`}>
+      }`}
+    >
       <Container className="flex h-full items-center justify-between">
         {/* Logo */}
         <Link
           to="/"
           aria-label="Maple Matrix homepage"
-          className="flex items-center space-x-2 xl:w-[35%] md:w-[30%] w-fit">
+          className="flex items-center space-x-2 xl:w-[35%] md:w-[30%] w-fit"
+        >
           <img
             src="/images/common/logo1.png"
             alt="Maple Matrix"
@@ -112,7 +114,8 @@ const Navbar = () => {
               <button
                 type="button"
                 aria-label="Open menu"
-                className="flex h-11 w-11 items-center justify-center text-white">
+                className="flex h-11 w-11 items-center justify-center text-white"
+              >
                 <Menu className="h-6 w-6" />
               </button>
             </SheetTrigger>
@@ -141,7 +144,8 @@ const Navbar = () => {
                 <Link
                   to="/about"
                   onClick={closeMobileMenu}
-                  className="block py-3 text-lg text-white transition-colors hover:text-primary">
+                  className="block py-3 text-lg text-white transition-colors hover:text-primary"
+                >
                   About
                 </Link>
 
@@ -151,7 +155,8 @@ const Navbar = () => {
                     type="button"
                     aria-expanded={mobileServicesOpen}
                     onClick={() => setMobileServicesOpen(!mobileServicesOpen)}
-                    className="flex w-full items-center justify-between py-3 text-lg text-white transition-colors hover:text-primary">
+                    className="flex w-full items-center justify-between py-3 text-lg text-white transition-colors hover:text-primary"
+                  >
                     Services
                     <ChevronDown
                       className={`h-5 w-5 transition-transform duration-300 ${
@@ -165,7 +170,8 @@ const Navbar = () => {
                       mobileServicesOpen
                         ? "grid-rows-[1fr] opacity-100"
                         : "grid-rows-[0fr] opacity-0"
-                    }`}>
+                    }`}
+                  >
                     <div className="overflow-hidden">
                       <div className="ml-1 space-y-1 border-l border-white/10 pb-2 pl-3">
                         {servicePages.map((service) => (
@@ -174,7 +180,8 @@ const Navbar = () => {
                             to={service.href}
                             onClick={closeMobileMenu}
                             tabIndex={mobileServicesOpen ? 0 : -1}
-                            className="block rounded-md px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-white/5 hover:text-white">
+                            className="block rounded-md px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-white/5 hover:text-white"
+                          >
                             {service.name}
                           </Link>
                         ))}
@@ -203,7 +210,8 @@ const Navbar = () => {
               <NavigationMenuLink asChild>
                 <Link
                   to="/about"
-                  className="px-4 py-2 text-white transition-colors hover:text-primary">
+                  className="px-4 py-2 text-white transition-colors hover:text-primary"
+                >
                   About
                 </Link>
               </NavigationMenuLink>
@@ -221,7 +229,8 @@ const Navbar = () => {
                       <NavigationMenuLink asChild key={service.href}>
                         <Link
                           to={service.href}
-                          className="block rounded-md px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-white/5 hover:text-white focus-visible:outline-none">
+                          className="block rounded-md px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-white/5 hover:text-white focus-visible:outline-none"
+                        >
                           {service.name}
                         </Link>
                       </NavigationMenuLink>

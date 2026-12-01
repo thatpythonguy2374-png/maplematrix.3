@@ -38,7 +38,8 @@ const Features = () => {
         {/* Card 1: Intelligent Financial Insights */}
         <FeatureCard
           imagePosition="right"
-          className="border-0 bg-[rgba(20,20,20,1)] sticky top-24">
+          className="border-0 bg-[rgba(20,20,20,1)] sticky top-24"
+        >
           <FeatureCardContent>
             <FeatureCardTitle className="mb-5">SEO Audit</FeatureCardTitle>
             <FeatureCardDescription className="mb-5">
@@ -64,20 +65,26 @@ const Features = () => {
           </FeatureCardContent>
           <FeatureCardImage
             src="/images/feature/seo-audit.webp"
-            alt="A laptop displaying the core web vitals of SEO through Google Search Console"></FeatureCardImage>
+            alt="A laptop displaying the core web vitals of SEO through Google Search Console"
+          ></FeatureCardImage>
         </FeatureCard>
 
         {/* Card 2: Effortless Payments And Transfers */}
         <FeatureCard
           imagePosition="left"
-          className="border-0 bg-[rgba(20,20,20,1)] sticky top-24">
+          className="border-0 bg-[rgba(20,20,20,1)] sticky top-24"
+        >
           <FeatureCardImage
             src="/images/feature/e-commerce-seo.webp"
-            alt="A notebook with handwritten Amazon SEO strategies"></FeatureCardImage>
+            alt="A notebook with handwritten Amazon SEO strategies"
+          ></FeatureCardImage>
           <FeatureCardContent>
             <FeatureCardTitle>E-commerce SEO</FeatureCardTitle>
             <FeatureCardDescription className="mb-5">
-              We optimize the category and product pages of your e-commerce
+              We optimize the category and product pages of your{" "}
+              <a href="https://maplematrix.in/services/e-commerce-website-development">
+                e-commerce
+              </a>
               store, so that without paying for ads to a marketing company you
               can get free high-intent shoppers.
             </FeatureCardDescription>
@@ -104,7 +111,8 @@ const Features = () => {
         {/* Card 3: Flexible Business Solutions */}
         <FeatureCard
           imagePosition="right"
-          className="border-0 bg-[rgba(20,20,20,1)] sticky top-24">
+          className="border-0 bg-[rgba(20,20,20,1)] sticky top-24"
+        >
           <FeatureCardContent>
             <FeatureCardTitle>AI search optimization</FeatureCardTitle>
             <FeatureCardDescription className="mb-5">
@@ -130,7 +138,8 @@ const Features = () => {
           </FeatureCardContent>
           <FeatureCardImage
             src="/images/feature/ai-seo.webp"
-            alt="Eyeglasses next to a smartphone displaying the ChatGPT AI app on a patterned surface. AI search optimization help yo get your brand in the AI chat recommendations"></FeatureCardImage>
+            alt="Eyeglasses next to a smartphone displaying the ChatGPT AI app on a patterned surface. AI search optimization help yo get your brand in the AI chat recommendations"
+          ></FeatureCardImage>
         </FeatureCard>
       </Container>
     </section>

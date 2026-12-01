@@ -13,7 +13,10 @@ const Hero = () => {
       content="Improve your online visibility with SEO services from Maple Matrix in Delhi. We help businesses improve search rankings, attract organic traffic and reach potential customers."
     />
 
-    <link rel="canonical" href="https://maplematrix.in/services/seo" />
+    <link
+      rel="canonical"
+      href="https://maplematrix.in/services/seo-services-in-delhi"
+    />
 
     <meta name="robots" content="index, follow" />
     <meta name="author" content="Maple Matrix" />
@@ -27,7 +30,10 @@ const Hero = () => {
       content="Build your online visibility with strategic SEO solutions focused on organic growth, search rankings and reaching the right audience."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://maplematrix.in/services/seo" />
+    <meta
+      property="og:url"
+      content="https://maplematrix.in/services/seo-services-in-delhi"
+    />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="SEO Services in Delhi | Maple Matrix" />
@@ -46,7 +52,8 @@ const Hero = () => {
         pb-16 md:pb-24
         bg-[url('/images/home/hero-bg.webp')]
         bg-cover bg-center bg-no-repeat
-      ">
+      "
+    >
       {/* Warm charcoal overlay */}
       <div className="absolute inset-0 bg-[#171412]/45 pointer-events-none" />
 

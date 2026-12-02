@@ -24,7 +24,7 @@ const Home = () => {
           name="description"
           content="Maple Matrix is a website development company in Delhi offering custom website development, mobile app development, e-commerce solutions and digital services for businesses."
         />
-        <link rel="canonical" href="https://www.maplematrix.in/" />
+        <link rel="canonical" href="https://maplematrix.in/" />
         <meta name="robots" content="index, follow" />
 
         <meta name="author" content="Maple Matrix" />

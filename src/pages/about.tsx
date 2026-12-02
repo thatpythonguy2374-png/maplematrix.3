@@ -18,7 +18,7 @@ const About = () => {
           name="description"
           content="Get know about Maple Matrix, web development company in Dwarka, New Delhi, Delhi. Offering App Development, E-commerce Development and SEO."
         />
-        <link rel="canonical" href="https://www.maplematrix.in/about" />
+        <link rel="canonical" href="https://maplematrix.in/about" />
         <meta name="robots" content="index, follow" />
 
         <meta name="author" content="Maple Matrix" />
@@ -35,7 +35,7 @@ const About = () => {
         />
 
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://www.maplematrix.in/about" />
+        <meta property="og:url" content="https://maplematrix.in/about" />
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
 

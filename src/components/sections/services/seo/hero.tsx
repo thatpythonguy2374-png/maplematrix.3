@@ -4,9 +4,7 @@ import { Helmet } from "react-helmet-async";
 import ServiceEnquiryForm from "@/components/sections/shared/service-enquiry-form";
 const Hero = () => {
   <Helmet>
-    <title>
-      SEO Services Company in Delhi | Search Engine Optimization | Maple Matrix
-    </title>
+    <title>SEO Services Company in Dwarka, Delhi | Maple Matrix</title>
 
     <meta
       name="description"

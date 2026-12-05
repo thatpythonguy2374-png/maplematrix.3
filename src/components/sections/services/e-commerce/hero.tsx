@@ -1,52 +1,8 @@
 import { AnimateOnView } from "@/components/ui/motion/animate-on-view";
 import { StaggerContainer } from "@/components/ui/motion/stagger";
 import ServiceEnquiryForm from "@/components/sections/shared/service-enquiry-form";
-import { Helmet } from "react-helmet-async";
 
 const Hero = () => {
-  <Helmet>
-    <title>
-      E-Commerce Website Development Company in Dwarka, Delhi | Maple Matrix
-    </title>
-
-    <meta
-      name="description"
-      content="Maple Matrix provides e-commerce website development services in Delhi. We build secure, scalable and user-friendly online stores that help businesses sell online."
-    />
-
-    <link
-      rel="canonical"
-      href="https://maplematrix.in/services/e-commerce-website-development"
-    />
-
-    <meta name="robots" content="index, follow" />
-    <meta name="author" content="Maple Matrix" />
-
-    <meta
-      property="og:title"
-      content="E-Commerce Development Services | Maple Matrix"
-    />
-    <meta
-      property="og:description"
-      content="Take your business online with a custom e-commerce website designed for smooth shopping experiences, secure payments and business growth."
-    />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://maplematrix.in/services/e-commerce-website-development"
-    />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="E-Commerce Website Development | Maple Matrix"
-    />
-    <meta
-      name="twitter:description"
-      content="Launch your online store with scalable e-commerce solutions built around your business."
-    />
-  </Helmet>;
-
   return (
     <section
       className="
@@ -56,8 +12,7 @@ const Hero = () => {
         pb-16 md:pb-24
         bg-[url('/images/home/hero-bg.webp')]
         bg-cover bg-center bg-no-repeat
-      "
-    >
+      ">
       {/* Warm charcoal overlay */}
       <div className="absolute inset-0 bg-[#171412]/45 pointer-events-none" />
 

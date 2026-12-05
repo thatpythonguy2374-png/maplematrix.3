@@ -2,64 +2,36 @@ import Container from "@/components/container";
 import Layout from "@/components/layout";
 import LegalHero from "@/components/sections/legal/hero";
 import SEO from "@/components/seo";
-import { appConfig } from "@/utils/app-config";
-import { Helmet } from "react-helmet-async";
+import { breadcrumbSchema, pageGraph, url } from "@/utils/schema";
+
+const PATH = "/legal/privacy-policy";
+
+const jsonLd = pageGraph(
+  {
+    "@type": "WebPage",
+    "@id": `${url(PATH)}#webpage`,
+    url: url(PATH),
+    name: "Privacy Policy | Maple Matrix",
+    isPartOf: { "@id": url("/#website") },
+  },
+  breadcrumbSchema([{ name: "Privacy Policy", path: PATH }]),
+);
 
 const PrivacyPolicyPage = () => {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    name: `Privacy & Policy | ${appConfig.name}`,
-    description: `${appConfig.description}`,
-    url: `${appConfig.url}/legal/privacy-&-policy`,
-  };
-
-  <Helmet>
-    <title>Privacy Policy | Maple Matrix</title>
-
-    <meta
-      name="description"
-      content="Read the Maple Matrix Privacy Policy to understand how we collect, use, protect and manage your personal information when you visit our website or use our services."
-    />
-
-    <link rel="canonical" href="https://maplematrix.in/legal/privacy-policy" />
-
-    <meta name="robots" content="index, follow" />
-    <meta name="author" content="Maple Matrix" />
-
-    <meta property="og:title" content="Privacy Policy | Maple Matrix" />
-    <meta
-      property="og:description"
-      content="Learn how Maple Matrix handles and protects your personal information and respects your privacy."
-    />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://maplematrix.in/legal/privacy-policy"
-    />
-
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Privacy Policy | Maple Matrix" />
-    <meta
-      name="twitter:description"
-      content="Understand how Maple Matrix collects, uses and protects your information."
-    />
-  </Helmet>;
-
   return (
     <>
       <SEO
-        title={`Privacy & Policy | ${appConfig.name}`}
-        description={`${appConfig.description}`}
-        canonicalUrl={`/legal/privacy-&-policy`}
-        ogType="website"
+        title="Privacy Policy | Maple Matrix"
+        description="Read how Maple Matrix collects, uses and protects your personal information when you visit our website or use our services."
+        canonicalUrl={PATH}
         jsonLd={jsonLd}
       />
       <Layout>
         <LegalHero
-          title={`Privacy & Policy`}
-          description={`  Last updated - November 25, 2026`}
+          title="Privacy Policy"
+          description="Last updated - November 25, 2026"
         />
+        {/* ...the rest of your <section> stays exactly as it is */}
         <section>
           <Container className="flex flex-col lg:flex-row justify-center md:gap-10 gap-6 py-[60px]">
             {/* Main Content Column */}

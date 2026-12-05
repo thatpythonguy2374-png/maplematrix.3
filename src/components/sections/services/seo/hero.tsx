@@ -1,46 +1,7 @@
 import { AnimateOnView } from "@/components/ui/motion/animate-on-view";
 import { StaggerContainer } from "@/components/ui/motion/stagger";
-import { Helmet } from "react-helmet-async";
 import ServiceEnquiryForm from "@/components/sections/shared/service-enquiry-form";
 const Hero = () => {
-  <Helmet>
-    <title>SEO Services Company in Dwarka, Delhi | Maple Matrix</title>
-
-    <meta
-      name="description"
-      content="Improve your online visibility with SEO services from Maple Matrix in Delhi. We help businesses improve search rankings, attract organic traffic and reach potential customers."
-    />
-
-    <link
-      rel="canonical"
-      href="https://maplematrix.in/services/seo-services-in-delhi"
-    />
-
-    <meta name="robots" content="index, follow" />
-    <meta name="author" content="Maple Matrix" />
-
-    <meta
-      property="og:title"
-      content="SEO Optimization Services | Maple Matrix"
-    />
-    <meta
-      property="og:description"
-      content="Build your online visibility with strategic SEO solutions focused on organic growth, search rankings and reaching the right audience."
-    />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://maplematrix.in/services/seo-services-in-delhi"
-    />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="SEO Services in Delhi | Maple Matrix" />
-    <meta
-      name="twitter:description"
-      content="Grow your organic reach and improve your search engine visibility with strategic SEO services."
-    />
-  </Helmet>;
-
   return (
     <section
       className="
@@ -50,8 +11,7 @@ const Hero = () => {
         pb-16 md:pb-24
         bg-[url('/images/home/hero-bg.webp')]
         bg-cover bg-center bg-no-repeat
-      "
-    >
+      ">
       {/* Warm charcoal overlay */}
       <div className="absolute inset-0 bg-[#171412]/45 pointer-events-none" />
 

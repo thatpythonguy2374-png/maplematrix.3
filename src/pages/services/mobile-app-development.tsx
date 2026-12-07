@@ -26,7 +26,7 @@ const MobileApp = () => {
   return (
     <>
       <SEO
-        title="Mobile App Development Company in Dwarka, Delhi | Maple Matrix"
+        title="Mobile App Development Company in Dwarka | Maple Matrix"
         description="Maple Matrix provides mobile app development services in Delhi. We create user-friendly, scalable and feature-rich mobile applications to support your business goals."
         canonicalUrl={PATH}
         jsonLd={jsonLd}

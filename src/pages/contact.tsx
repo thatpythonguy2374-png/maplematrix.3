@@ -8,7 +8,7 @@ const jsonLd = pageGraph(
     "@type": "ContactPage",
     "@id": `${url("/contact")}#webpage`,
     url: url("/contact"),
-    name: "Contact Maple Matrix | Website development company in Dwarka, Delhi",
+    name: "Contact Maple Matrix | Website development company in Dwarka",
     about: { "@id": url("/#organization") },
     isPartOf: { "@id": url("/#website") },
   },
@@ -19,7 +19,7 @@ const Contact = () => {
   return (
     <>
       <SEO
-        title="Contact Maple Matrix | Web & App Development Dwarka, Delhi"
+        title="Contact Maple Matrix | Web & App Development Dwarka"
         description="Looking for website development, app development or e-commerce website services in India? Contact Maple Matrix for custom website development, e-commerce website, app development and SEO."
         canonicalUrl="/contact"
         jsonLd={jsonLd}

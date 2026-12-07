@@ -19,7 +19,7 @@ const homeJsonLd = {
       name: "Maple Matrix",
       url: "https://maplematrix.in/",
       description:
-        "Maple Matrix is a web development company in Dwarka, Delhi offering website development, e-commerce development, SEO optimization and mobile app development services.",
+        "Maple Matrix is a web development company in Dwarka offering website development, e-commerce development, SEO optimization and mobile app development services.",
     },
     {
       "@type": "WebSite",
@@ -38,8 +38,8 @@ const Home = () => {
   return (
     <>
       <SEO
-        title="Website Development Company in Dwarka, Delhi | Maple Matrix"
-        description="Maple Matrix is a website development company in Dwarka, Delhi offering custom websites, mobile apps and e-commerce solutions for businesses."
+        title="Website Development Company in Dwarka | Maple Matrix"
+        description="Maple Matrix is a website development company in Dwarka offering custom websites, mobile apps and e-commerce solutions for businesses."
         canonicalUrl="/"
         jsonLd={homeJsonLd}
       />

@@ -27,7 +27,7 @@ const SeoServices = () => {
   return (
     <>
       <SEO
-        title="SEO Services Company in Dwarka, Delhi | Maple Matrix"
+        title="SEO Services Company in Dwarka | Maple Matrix"
         description="Improve your online visibility with SEO services from Maple Matrix in Delhi. We help businesses improve search rankings, attract organic traffic and reach potential customers."
         canonicalUrl={PATH}
         jsonLd={jsonLd}

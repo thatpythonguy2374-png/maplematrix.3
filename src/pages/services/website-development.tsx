@@ -27,7 +27,7 @@ const WebsiteDevelopment = () => {
   return (
     <>
       <SEO
-        title="Website Development Company in Dwarka, Delhi | Maple Matrix"
+        title="Website Development Company in Dwarka | Maple Matrix"
         description="Looking for a website development company in Delhi? Maple Matrix builds custom business websites, e-commerce stores and web applications tailored to your business needs."
         canonicalUrl={PATH}
         jsonLd={jsonLd}

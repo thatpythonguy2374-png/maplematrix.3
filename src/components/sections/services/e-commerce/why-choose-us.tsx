@@ -24,9 +24,9 @@ const benefits = [
   },
   {
     icon: Gauge,
-    title: "Developers and SEO under one roof",
+    title: "Ready for a bigger catalog",
     description:
-      "The same team that builds the store can fix technical SEO problems and speed issues, with no hand-offs between vendors.",
+      "Start with ten products or then thousand. The store keeps up as you grow.",
   },
 ];
 
@@ -40,16 +40,16 @@ const WhyChooseUs = () => {
         <AnimateOnView once blur>
           <div className="mx-auto mb-14 max-w-2xl text-center md:mb-20">
             <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#F5F1ED]">
-              Why Maple Matrix
+              Why Maple Matrix for E-commerce
             </span>
             <h2 className="h2 mt-4 mb-5 text-[#F5F1ED]">
-              More Than Just a Website.{" "}
-              <span className="text-gradient">A Better Way Forward.</span>
+              Build to Sell{" "}
+              <span className="text-gradient">Not Just to Look Good.</span>
             </h2>
             <p className="text-body-md text-[#F5F1ED]">
-              Good websites bring everything together: thoughtful design,
-              reliable technology, and a clear understanding of what your
-              business needs.
+              An online store has one job: make it easy for people to buy. We
+              build stores that are fast, simple to browse, and painless to
+              check out from, so more of your visitors become customers.
             </p>
           </div>
         </AnimateOnView>
@@ -69,14 +69,14 @@ const WhyChooseUs = () => {
                 </span>
 
                 <h3 className="mt-3 mb-5 text-3xl font-medium text-[#F5F1ED] md:text-4xl">
-                  Every Detail Has a Purpose.
+                  Every Step to Checkout Matters.
                 </h3>
 
                 <p className="mb-8 leading-relaxed text-[#B8AAA0]">
-                  We don't just put together pages and call it a website. We
-                  think about your visitors, your business goals, and the
-                  experience you want people to remember. Every design and
-                  development decision has a reason.
+                  We look at your store the way a shopper does. Where do they
+                  get stuck? What makes them hesitate? What would bring them
+                  back? We fix those things first, from product pages to
+                  payment, before adding anything flashy.
                 </p>
               </div>
 

@@ -11,7 +11,7 @@ import { ArrowRight } from "lucide-react";
 
 const integrations = [
   {
-    id: "website-development",
+    id: "website-development-company-in-delhi",
     name: "Website Development",
     description:
       "Your website is more than just an online identity. It's where people find your brand, get to know tour services and decide to work with you. We build digital experiences that matter on every interation.",
@@ -24,7 +24,7 @@ const integrations = [
     color: "bg-rose-500/10",
   },
   {
-    id: "e-commerce",
+    id: "e-commerce-website-development",
     name: "E-Commerce",
     description:
       "Your online store should do more than display products. It should make shopping effortless, build customer confidence, and turn visitors into buyers. You get a store that is easy for customers to buy from, easy for your team to manage, and set up so Google can find your products.",
@@ -37,7 +37,7 @@ const integrations = [
     color: "bg-blue-500/10",
   },
   {
-    id: "seo",
+    id: "seo-services-in-delhi",
     name: "SEO",
     description:
       "A great website is just the starting point. Our SEO services help your business rank higher on Google, reach people who are actively seaching for what you offer, and turn that organic traffic into real enquiries and customers.",
@@ -50,7 +50,7 @@ const integrations = [
     color: "bg-pink-500/10",
   },
   {
-    id: "mobile-app-development",
+    id: "mobile-app-development-in-delhi",
     name: "Mobile App Development",
     description:
       "We build, design and develop Android, iOS and cross platform mobile applications that delivers seamless user experience. You will get a complete working application with design by your approval.",

@@ -53,9 +53,9 @@ const WhyChooseUs = () => {
               <span className="text-gradient">A Better Way Forward.</span>
             </h2>
             <p className="text-body-md text-[#F5F1ED]">
-              Good websites bring everything together: thoughtful design,
-              reliable technology, and a clear understanding of what your
-              business needs.
+              A website should do more than look nice. It should load fast, make
+              sense to the people using it, and quietly help your business grow.
+              That's what we build, and it starts with listening.
             </p>
           </div>
         </AnimateOnView>
@@ -71,7 +71,7 @@ const WhyChooseUs = () => {
                 </div>
 
                 <span className="text-xs uppercase tracking-widest text-[#C9A283]">
-                  Our Approach
+                  How We Work
                 </span>
 
                 <h3 className="mt-3 mb-5 text-3xl font-medium text-[#F5F1ED] md:text-4xl">
@@ -79,16 +79,12 @@ const WhyChooseUs = () => {
                 </h3>
 
                 <p className="mb-8 leading-relaxed text-[#B8AAA0]">
-                  We don't just put together pages and call it a website. We
-                  think about your visitors, your business goals, and the
-                  experience you want people to remember. Every design and
-                  development decision has a reason.
+                  Before we open a design file, we want to know who your
+                  customers are, what they're trying to do on your site, and
+                  what success looks like for you. Then every choice, from the
+                  layout to the loading speed, is made with that in mind. If
+                  something doesn't earn its place, it doesn't go in.
                 </p>
-
-                <div className="flex items-center gap-2 text-sm text-[#C9A283]">
-                  Thoughtful design. Meaningful results.
-                  <ArrowUpRight className="h-4 w-4" />
-                </div>
               </div>
 
               <div className="absolute bottom-8 right-8 hidden opacity-20 md:block">

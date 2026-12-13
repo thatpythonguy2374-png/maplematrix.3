@@ -3,7 +3,6 @@ import { AnimateOnView } from "@/components/ui/motion/animate-on-view";
 import {
   ArrowUpRight,
   Gauge,
-  Layers3,
   ShieldCheck,
   Smartphone,
   Sparkles,
@@ -12,27 +11,20 @@ import {
 const benefits = [
   {
     icon: Sparkles,
-    title: "Designed Around Your Brand",
+    title: "Content People Trust",
     description:
-      "Your business is unique, and your website should be too. We create custom experiences that reflect your identity and connect with your audience.",
+      "Pages and articles written for your customers first, search engines second.",
   },
   {
     icon: Smartphone,
-    title: "Responsive on Every Screen",
+    title: "Found in Your Area",
     description:
-      "From smartphones to large desktop displays, your website will adapt beautifully to every screen size.",
+      "Google Business Profile and local search, so nearby customers can find you.",
   },
   {
     icon: Gauge,
-    title: "Performance That Matters",
-    description:
-      "We focus on clean code, optimized assets, and efficient development to deliver smooth and reliable experiences.",
-  },
-  {
-    icon: Layers3,
-    title: "Built to Grow With You",
-    description:
-      "We build flexible digital foundations that can evolve as your business expands and your requirements change.",
+    title: "Honest Updates",
+    description: "What's working, what isn't, and what we're doing next.",
   },
 ];
 
@@ -46,16 +38,17 @@ const WhyChooseUs = () => {
         <AnimateOnView once blur>
           <div className="mx-auto mb-14 max-w-2xl text-center md:mb-20">
             <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#F5F1ED]">
-              Why Maple Matrix
+              Why Maple Matrix for SEO
             </span>
             <h2 className="h2 mt-4 mb-5 text-[#F5F1ED]">
-              More Than Just a Website.{" "}
-              <span className="text-gradient">A Better Way Forward.</span>
+              Be Found by People{" "}
+              <span className="text-gradient">Who Are Already Looking.</span>
             </h2>
             <p className="text-body-md text-[#F5F1ED]">
-              Good websites bring everything together: thoughtful design,
-              reliable technology, and a clear understanding of what your
-              business needs.
+              SEO isn't a trick. It's making your site genuinely useful and easy
+              for search engines to understand. We do the steady work that earns
+              lasting rankings, without shortcuts that come back to hurt you
+              later.
             </p>
           </div>
         </AnimateOnView>
@@ -71,24 +64,20 @@ const WhyChooseUs = () => {
                 </div>
 
                 <span className="text-xs uppercase tracking-widest text-[#C9A283]">
-                  Our Approach
+                  How We Work
                 </span>
 
                 <h3 className="mt-3 mb-5 text-3xl font-medium text-[#F5F1ED] md:text-4xl">
-                  Every Detail Has a Purpose.
+                  Real Traffic From Real Searches.
                 </h3>
 
                 <p className="mb-8 leading-relaxed text-[#B8AAA0]">
-                  We don't just put together pages and call it a website. We
-                  think about your visitors, your business goals, and the
-                  experience you want people to remember. Every design and
-                  development decision has a reason.
+                  We start by learning what your customers actually type into
+                  Google. Then we fix the technical issues holding your site
+                  back and create content that answers those questions better
+                  than anyone else. You get reports in plain language, not a
+                  wall of numbers.
                 </p>
-
-                <div className="flex items-center gap-2 text-sm text-[#C9A283]">
-                  Thoughtful design. Meaningful results.
-                  <ArrowUpRight className="h-4 w-4" />
-                </div>
               </div>
 
               <div className="absolute bottom-8 right-8 hidden opacity-20 md:block">

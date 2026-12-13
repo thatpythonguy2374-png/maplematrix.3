@@ -80,8 +80,11 @@ const Features = () => {
           <FeatureCardContent>
             <FeatureCardTitle>E-commerce Websites</FeatureCardTitle>
             <FeatureCardDescription className="mb-5">
-              Sell online with beautifully designed stores, seamless checkout
-              experiences, secure payments, and easy product management.
+              <a href="https://maplematrix.in/services/e-commerce-website-development">
+                Sell online
+              </a>{" "}
+              with beautifully designed stores, seamless checkout experiences,
+              secure payments, and easy product management.
             </FeatureCardDescription>
             <FeatureCardBenefits>
               <FeatureCardBenefitItem>

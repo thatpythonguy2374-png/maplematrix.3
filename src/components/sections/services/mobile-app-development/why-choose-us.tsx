@@ -40,16 +40,16 @@ const WhyChooseUs = () => {
         <AnimateOnView once blur>
           <div className="mx-auto mb-14 max-w-2xl text-center md:mb-20">
             <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#F5F1ED]">
-              Why Maple Matrix
+              Why Maple Matrix for Mobile Apps
             </span>
             <h2 className="h2 mt-4 mb-5 text-[#F5F1ED]">
-              More Than Just a Website.{" "}
-              <span className="text-gradient">A Better Way Forward.</span>
+              Apps People{" "}
+              <span className="text-gradient">Actually Keep Using.</span>
             </h2>
             <p className="text-body-md text-[#F5F1ED]">
-              Good websites bring everything together: thoughtful design,
-              reliable technology, and a clear understanding of what your
-              business needs.
+              Plenty of apps get downloaded once and deleted a week later. We
+              build ones that solve a real problem, feel natural to use, and
+              give people a reason to come back.
             </p>
           </div>
         </AnimateOnView>
@@ -69,15 +69,14 @@ const WhyChooseUs = () => {
                 </span>
 
                 <h3 className="mt-3 mb-5 text-3xl font-medium text-[#F5F1ED] md:text-4xl">
-                  Every Detail Has a Purpose.
+                  Start With the Problem, Not the Screen.
                 </h3>
 
                 <p className="mb-8 leading-relaxed text-[#B8AAA0]">
-                  We don't just build apps and call that mobile application. We
-                  think about your users, your business goals and the experience
-                  you want them to have on every screen. Each design and
-                  development decision is taken to build an app that feels
-                  intuitive, performs smoothly and delivers real value.
+                  Before we design anything, we work out who the app is for and
+                  what it needs to do really well. We keep the first version
+                  focused, get it into real hands early, and improve it based on
+                  how people actually use it.
                 </p>
               </div>
 

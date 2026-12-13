@@ -196,7 +196,10 @@ const Features = () => {
                 Smooth platform migration with data preservation.
               </FeatureCardBenefitItem>
               <FeatureCardBenefitItem>
-                SEO-friendly redirects and performance optimization.
+                <a href="https://maplematrix.in/services/seo-services-in-delhi">
+                  SEO-friendly
+                </a>{" "}
+                redirects and performance optimization.
               </FeatureCardBenefitItem>
             </FeatureCardBenefits>
 

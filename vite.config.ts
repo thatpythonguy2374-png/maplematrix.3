@@ -31,12 +31,23 @@ export default defineConfig(({ mode }) => ({
     },
   },
 
-  build: {
-    minify: "esbuild",
-    cssMinify: true,
-    cssCodeSplit: true,
-    sourcemap: false,
-    reportCompressedSize: true,
-    chunkSizeWarningLimit: 600,
+ build: {
+  minify: "esbuild",
+  cssMinify: true,
+  cssCodeSplit: true,
+  sourcemap: false,
+  reportCompressedSize: true,
+  chunkSizeWarningLimit: 600,
+  rollupOptions: {
+    output: {
+      manualChunks(id) {
+        if (!id.includes("node_modules")) return;
+        if (id.includes("lottie-web")) return "lottie";
+        if (id.includes("react-dom") || id.includes("react-router") || id.includes("/react/")) return "react";
+        if (id.includes("@radix-ui")) return "radix";
+        if (id.includes("framer-motion") || id.includes("motion")) return "motion";
+      },
+    },
   },
+},
 }));

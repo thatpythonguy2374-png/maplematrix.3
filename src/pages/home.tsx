@@ -22,12 +22,16 @@ const homeJsonLd = {
       name: "Maple Matrix",
       url: "https://maplematrix.in/",
       logo: "https://maplematrix.in/favicon.ico",
+      telephone: "+91-9582548338",
+      priceRange: "₹₹",
       description:
         "Maple Matrix is a website development company in Dwarka offering custom website development, e-commerce development, SEO optimization, and mobile app development services.",
       address: {
         "@type": "PostalAddress",
+        streetAddress: "Sector 7, Dwarka",
         addressLocality: "Dwarka",
         addressRegion: "New Delhi",
+        postalCode: "110077",
         addressCountry: "IN",
       },
       areaServed: [

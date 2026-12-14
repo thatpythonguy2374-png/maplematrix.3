@@ -26,25 +26,27 @@ const Hero = () => {
         <div className="max-w-4xl mx-auto text-center">
           <StaggerContainer>
             <AnimateOnView blur>
-              <h1 className="h1 text-[#F5F1ED] mb-5">
+              <h1 className="inline-block text-xs sm:text-sm uppercase tracking-[0.2em] text-[#D4B59E] font-medium mb-4">
+                E-Commerce Website Development Company in Delhi NCR
+              </h1>
+
+              <p className="h1 text-[#F5F1ED] mb-5 text-balance">
                 Build an Online Store That Drives Sales{" "}
                 <span className="text-gradient">Forward.</span>
-              </h1>
+              </p>
             </AnimateOnView>
 
             <AnimateOnView blur delay={0.2}>
               <p className="text-body-md text-[#E3DAD2] max-w-2xl mx-auto mb-5">
-                Your online store should do more than display products. It
-                should make shopping effortless, build customer confidence, and
-                turn visitors into buyers. You get a store that is easy for
-                customers to buy from, easy for your team to manage, and set up
-                so Google can find your products.
+                Your online store should do more than display products. We build
+                high-converting e-commerce websites in Delhi that make shopping
+                effortless, build customer confidence, and are structured so
+                Google can easily find and rank your products.
               </p>
             </AnimateOnView>
           </StaggerContainer>
 
           {/* E-commerce Enquiry Form */}
-
           <StaggerContainer className="relative mx-auto mt-16 w-full max-w-[600px]">
             <AnimateOnView delay={0.2} className="w-full">
               <div className="relative overflow-hidden rounded-2xl border border-[#493B30] bg-[#1C1917]/95 p-6 shadow-[0_25px_70px_rgba(0,0,0,0.5)] backdrop-blur-xl sm:p-8">

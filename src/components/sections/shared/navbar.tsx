@@ -82,9 +82,9 @@ const Navbar = () => {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-40 h-20 md:h-24 transition-colors duration-300 ${
+      className={`fixed inset-x-0 top-0 z-40 h-16 md:h-[72px] transition-all duration-300 ${
         scrolled
-          ? "border-b border-border bg-background/90 backdrop-blur-md"
+          ? "border-b border-white/10 bg-background/55 backdrop-blur-lg"
           : "border-b border-transparent bg-transparent"
       }`}>
       <Container className="flex h-full items-center justify-between">
@@ -96,12 +96,12 @@ const Navbar = () => {
           <img
             src="/images/common/logo1.png"
             alt="Maple Matrix"
-            width={160}
-            height={40}
+            width={144}
+            height={36}
             loading="eager"
             fetchPriority="high"
             decoding="async"
-            className="h-10 w-40 object-contain"
+            className="h-8 md:h-9 w-auto object-contain"
           />
         </Link>
 
@@ -112,8 +112,8 @@ const Navbar = () => {
               <button
                 type="button"
                 aria-label="Open menu"
-                className="flex h-11 w-11 items-center justify-center text-white">
-                <Menu className="h-6 w-6" />
+                className="flex h-10 w-10 items-center justify-center text-white">
+                <Menu className="h-5 w-5" />
               </button>
             </SheetTrigger>
 
@@ -203,25 +203,25 @@ const Navbar = () => {
               <NavigationMenuLink asChild>
                 <Link
                   to="/about"
-                  className="px-4 py-2 text-white transition-colors hover:text-primary">
+                  className="px-3.5 py-1.5 text-sm text-white transition-colors hover:text-primary">
                   About
                 </Link>
               </NavigationMenuLink>
             </NavigationMenuItem>
 
             <NavigationMenuItem>
-              <NavigationMenuTrigger className="bg-transparent text-white hover:bg-transparent hover:text-primary data-[state=open]:bg-transparent">
+              <NavigationMenuTrigger className="h-9 bg-transparent px-3.5 text-sm text-white hover:bg-transparent hover:text-primary data-[state=open]:bg-transparent">
                 Services
               </NavigationMenuTrigger>
 
               <NavigationMenuContent>
-                <div className="w-[260px] bg-background p-5">
+                <div className="w-[260px] bg-background/85 backdrop-blur-lg p-4">
                   <div className="space-y-1">
                     {servicePages.map((service) => (
                       <NavigationMenuLink asChild key={service.href}>
                         <Link
                           to={service.href}
-                          className="block rounded-md px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-white/5 hover:text-white focus-visible:outline-none">
+                          className="block rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-white/5 hover:text-white focus-visible:outline-none">
                           {service.name}
                         </Link>
                       </NavigationMenuLink>
@@ -235,7 +235,7 @@ const Navbar = () => {
 
         {/* Desktop Contact */}
         <div className="hidden w-fit items-center justify-end gap-2 md:w-[30%] xl:w-[35%] lg:flex">
-          <Button asChild>
+          <Button asChild size="sm" className="h-9 px-4 text-sm">
             <Link to="/contact">Contact Us</Link>
           </Button>
         </div>

@@ -1,6 +1,7 @@
 import { AnimateOnView } from "@/components/ui/motion/animate-on-view";
 import { StaggerContainer } from "@/components/ui/motion/stagger";
 import ServiceEnquiryForm from "@/components/sections/shared/service-enquiry-form";
+
 const Hero = () => {
   return (
     <section
@@ -25,23 +26,26 @@ const Hero = () => {
         <div className="max-w-4xl mx-auto text-center">
           <StaggerContainer>
             <AnimateOnView blur>
-              <h1 className="h1 text-[#F5F1ED] mb-5">
-                Get found on <span className="text-gradient"> Google.</span>
+              <h1 className="inline-block text-xs sm:text-sm uppercase tracking-[0.2em] text-[#D4B59E] font-medium mb-4">
+                SEO Services in Delhi &amp; Dwarka
               </h1>
+
+              <p className="h1 text-[#F5F1ED] mb-5 text-balance">
+                Get found on <span className="text-gradient">Google.</span>
+              </p>
             </AnimateOnView>
 
             <AnimateOnView blur delay={0.2}>
               <p className="text-body-md text-[#E3DAD2] max-w-2xl mx-auto mb-5">
-                A great website is just the starting point. Our SEO services
-                help your business rank higher on Google, reach people who are
-                actively seaching for what you offer, and turn that organic
-                traffic into real enquiries and customers.
+                A great website is just the starting point. Our SEO services in
+                Delhi help your business rank higher on Google, reach local
+                customers who are actively searching for what you offer, and
+                turn that organic traffic into real enquiries and customers.
               </p>
             </AnimateOnView>
           </StaggerContainer>
 
-          {/* Device showcase */}
-
+          {/* Enquiry Form */}
           <StaggerContainer className="relative mx-auto mt-16 w-full max-w-[600px]">
             <AnimateOnView delay={0.2} className="w-full">
               <div className="relative overflow-hidden rounded-2xl border border-[#493B30] bg-[#1C1917]/95 p-6 shadow-[0_25px_70px_rgba(0,0,0,0.5)] backdrop-blur-xl sm:p-8">

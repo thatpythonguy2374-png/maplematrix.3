@@ -27,16 +27,22 @@ const Hero = () => {
       <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           <StaggerContainer>
-            <h1 className="h1 text-[#F5F1ED] mb-5 text-balance">
+            {/* Semantic H1 in the eyebrow for exact local SEO alignment */}
+            <h1 className="inline-block text-xs sm:text-sm uppercase tracking-[0.2em] text-[#D4B59E] font-medium mb-4">
+              Website Development Company in Dwarka, Delhi
+            </h1>
+
+            {/* Visual hero display headline (uses your .h1 styling without creating a second <h1>) */}
+            <p className="h1 text-[#F5F1ED] mb-5 text-balance">
               Web Designs That Speak For Your{" "}
               <span className="text-gradient">Brand.</span>
-            </h1>
+            </p>
 
             <AnimateOnView blur delay={0.2}>
               <p className="text-body-md text-[#EFE8E1] max-w-xl mx-auto mb-8 text-balance">
-                Created for every screen, optimized for every experience. We
-                build responsive websites that scale to any device, keeping your
-                brand looking its best everywhere.
+                Maple Matrix builds fast, responsive websites, mobile apps, and
+                e-commerce solutions tailored for businesses across Dwarka and
+                Delhi NCR crafted for every screen and optimized to convert.
               </p>
             </AnimateOnView>
 
@@ -68,7 +74,7 @@ const Hero = () => {
                 <AnimateOnView delay={0.3} className="w-full h-full">
                   <img
                     src="/images/home/tablet.webp"
-                    alt="Responsive website displayed on a tablet"
+                    alt="Responsive website design by Maple Matrix displayed on a tablet"
                     width={568}
                     height={728}
                     loading="eager"
@@ -84,7 +90,7 @@ const Hero = () => {
                 <AnimateOnView delay={0.1} className="w-full h-full">
                   <img
                     src="/images/home/desktop.webp"
-                    alt="Website displayed on a desktop monitor"
+                    alt="Custom business website displayed on a desktop monitor"
                     width={808}
                     height={600}
                     loading="eager"
@@ -100,7 +106,7 @@ const Hero = () => {
                 <AnimateOnView delay={0.2} className="w-full h-full">
                   <img
                     src="/images/home/phone.webp"
-                    alt="Website displayed on a mobile phone"
+                    alt="Mobile-first website interface displayed on a smartphone"
                     width={408}
                     height={808}
                     loading="eager"
